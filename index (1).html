@@ -1,0 +1,2247 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#1e3a8a" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="حساب کارواش" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0iIzFlM2E4YSIvPgogIDxwYXRoIGQ9Ik0yNTYgOTZjMCAwLTQ4IDU2LTQ4IDg2YTQ4IDQ4IDAgMCAwIDk2IDBjMC0zMC00OC04Ni00OC04NnoiIGZpbGw9IiM2MGE1ZmEiLz4KICA8cGF0aCBkPSJNMTMyIDI5NmwzMC02MmM4LTE1IDIyLTI0IDM4LTI0aDExMmMxNiAwIDMwIDkgMzggMjRsMzAgNjJjMTMgNiAyMiAxOSAyMiAzNXY0MmMwIDEwLTggMTgtMTggMThoLTIyYy0xMCAwLTE4LTgtMTgtMTh2LTEySDE2OHYxMmMwIDEwLTggMTgtMTggMThoLTIyYy0xMCAwLTE4LTgtMTgtMTh2LTQyYzAtMTYgOS0yOSAyMi0zNXptNDQtMTZoMTYwbC0xOC0zOGMtNC03LTExLTEyLTE5LTEySDIxM2MtOCAwLTE1IDUtMTkgMTJsLTE4IDM4eiIgZmlsbD0iI2ZmZmZmZiIvPgogIDxjaXJjbGUgY3g9IjE3NiIgY3k9IjMxOCIgcj0iMTgiIGZpbGw9IiMxZTNhOGEiLz4KICA8Y2lyY2xlIGN4PSIzMzYiIGN5PSIzMTgiIHI9IjE4IiBmaWxsPSIjMWUzYThhIi8+Cjwvc3ZnPg==" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0iIzFlM2E4YSIvPgogIDxwYXRoIGQ9Ik0yNTYgOTZjMCAwLTQ4IDU2LTQ4IDg2YTQ4IDQ4IDAgMCAwIDk2IDBjMC0zMC00OC04Ni00OC04NnoiIGZpbGw9IiM2MGE1ZmEiLz4KICA8cGF0aCBkPSJNMTMyIDI5NmwzMC02MmM4LTE1IDIyLTI0IDM4LTI0aDExMmMxNiAwIDMwIDkgMzggMjRsMzAgNjJjMTMgNiAyMiAxOSAyMiAzNXY0MmMwIDEwLTggMTgtMTggMThoLTIyYy0xMCAwLTE4LTgtMTgtMTh2LTEySDE2OHYxMmMwIDEwLTggMTgtMTggMThoLTIyYy0xMCAwLTE4LTgtMTgtMTh2LTQyYzAtMTYgOS0yOSAyMi0zNXptNDQtMTZoMTYwbC0xOC0zOGMtNC03LTExLTEyLTE5LTEySDIxM2MtOCAwLTE1IDUtMTkgMTJsLTE4IDM4eiIgZmlsbD0iI2ZmZmZmZiIvPgogIDxjaXJjbGUgY3g9IjE3NiIgY3k9IjMxOCIgcj0iMTgiIGZpbGw9IiMxZTNhOGEiLz4KICA8Y2lyY2xlIGN4PSIzMzYiIGN5PSIzMTgiIHI9IjE4IiBmaWxsPSIjMWUzYThhIi8+Cjwvc3ZnPg==" />
+  <link rel="manifest" href="data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%20%22%D8%AD%D8%B3%D8%A7%D8%A8%20%D9%85%D8%A7%D9%87%D8%A7%D9%86%D9%87%20%DA%A9%D8%A7%D8%B1%D9%88%D8%A7%D8%B4%22%2C%20%22short_name%22%3A%20%22%D8%AD%D8%B3%D8%A7%D8%A8%20%DA%A9%D8%A7%D8%B1%D9%88%D8%A7%D8%B4%22%2C%20%22description%22%3A%20%22%D9%86%D8%B1%D9%85%E2%80%8C%D8%A7%D9%81%D8%B2%D8%A7%D8%B1%20%D8%AB%D8%A8%D8%AA%20%D9%88%20%D8%AD%D8%B3%D8%A7%D8%A8%D8%AF%D8%A7%D8%B1%DB%8C%20%D9%85%D8%A7%D9%87%D8%A7%D9%86%D9%87%20%DA%A9%D8%A7%D8%B1%D9%88%D8%A7%D8%B4%22%2C%20%22start_url%22%3A%20%22./%22%2C%20%22scope%22%3A%20%22./%22%2C%20%22display%22%3A%20%22standalone%22%2C%20%22orientation%22%3A%20%22portrait%22%2C%20%22background_color%22%3A%20%22%23f1f5f9%22%2C%20%22theme_color%22%3A%20%22%231e3a8a%22%2C%20%22dir%22%3A%20%22rtl%22%2C%20%22lang%22%3A%20%22fa%22%2C%20%22icons%22%3A%20%5B%7B%22src%22%3A%20%22data%3Aimage/svg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0iIzFlM2E4YSIvPgogIDxwYXRoIGQ9Ik0yNTYgOTZjMCAwLTQ4IDU2LTQ4IDg2YTQ4IDQ4IDAgMCAwIDk2IDBjMC0zMC00OC04Ni00OC04NnoiIGZpbGw9IiM2MGE1ZmEiLz4KICA8cGF0aCBkPSJNMTMyIDI5NmwzMC02MmM4LTE1IDIyLTI0IDM4LTI0aDExMmMxNiAwIDMwIDkgMzggMjRsMzAgNjJjMTMgNiAyMiAxOSAyMiAzNXY0MmMwIDEwLTggMTgtMTggMThoLTIyYy0xMCAwLTE4LTgtMTgtMTh2LTEySDE2OHYxMmMwIDEwLTggMTgtMTggMThoLTIyYy0xMCAwLTE4LTgtMTgtMTh2LTQyYzAtMTYgOS0yOSAyMi0zNXptNDQtMTZoMTYwbC0xOC0zOGMtNC03LTExLTEyLTE5LTEySDIxM2MtOCAwLTE1IDUtMTkgMTJsLTE4IDM4eiIgZmlsbD0iI2ZmZmZmZiIvPgogIDxjaXJjbGUgY3g9IjE3NiIgY3k9IjMxOCIgcj0iMTgiIGZpbGw9IiMxZTNhOGEiLz4KICA8Y2lyY2xlIGN4PSIzMzYiIGN5PSIzMTgiIHI9IjE4IiBmaWxsPSIjMWUzYThhIi8%2BCjwvc3ZnPg%3D%3D%22%2C%20%22sizes%22%3A%20%22192x192%20512x512%22%2C%20%22type%22%3A%20%22image/svg%2Bxml%22%2C%20%22purpose%22%3A%20%22any%20maskable%22%7D%5D%7D" />
+  <title>حساب ماهانه کارواش</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #f1f5f9;
+      --bg-card: #ffffff;
+      --bg-subtle: #f8fafc;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --text-light: #94a3b8;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --primary-border: #bfdbfe;
+      --emerald: #059669;
+      --emerald-hover: #047857;
+      --emerald-soft: #ecfdf5;
+      --emerald-border: #a7f3d0;
+      --amber: #d97706;
+      --amber-soft: #fffbeb;
+      --amber-border: #fde68a;
+      --indigo: #4f46e5;
+      --indigo-soft: #eef2ff;
+      --indigo-border: #c7d2fe;
+      --rose: #e11d48;
+      --rose-soft: #fff1f2;
+      --rose-border: #fecdd3;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 4px 16px rgba(15, 23, 42, 0.07);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Vazirmatn', Tahoma, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      min-height: 100vh;
+      padding-bottom: 84px;
+      line-height: 1.5;
+    }
+
+    button, input, select {
+      font-family: inherit;
+    }
+
+    .app-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: #1e3a8a;
+      color: #ffffff;
+      box-shadow: 0 2px 10px rgba(30, 58, 138, 0.18);
+    }
+
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 16px;
+      height: 62px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #93c5fd;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 16px;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      color: #bfdbfe;
+    }
+
+    .top-nav {
+      display: none;
+      align-items: center;
+      gap: 6px;
+      background: rgba(15, 23, 42, 0.28);
+      padding: 5px;
+      border-radius: 13px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    @media (min-width: 680px) {
+      .top-nav {
+        display: flex;
+      }
+      body {
+        padding-bottom: 32px;
+      }
+    }
+
+    .nav-btn {
+      border: none;
+      background: transparent;
+      color: #dbeafe;
+      padding: 8px 16px;
+      border-radius: 9px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: all 0.18s ease;
+    }
+
+    .nav-btn:hover {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+    }
+
+    .nav-btn.active {
+      background: #ffffff;
+      color: #1e3a8a;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    }
+
+    .badge-count {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 22px;
+      height: 20px;
+      padding: 0 6px;
+      border-radius: 99px;
+      font-size: 11.5px;
+      font-weight: 800;
+      background: #2563eb;
+      color: #ffffff;
+    }
+
+    .nav-btn.active .badge-count {
+      background: #dbeafe;
+      color: #1e3a8a;
+    }
+
+    .mobile-tabbar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 45;
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      padding: 6px 12px;
+      box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.06);
+    }
+
+    @media (min-width: 680px) {
+      .mobile-tabbar {
+        display: none;
+      }
+    }
+
+    .mob-tab {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      padding: 7px 6px;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      position: relative;
+      transition: all 0.15s ease;
+    }
+
+    .mob-tab.active {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .mob-badge {
+      position: absolute;
+      top: 4px;
+      left: calc(50% - 28px);
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 10.5px;
+      font-weight: 800;
+      min-width: 19px;
+      height: 18px;
+      padding: 0 5px;
+      border-radius: 99px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 18px 16px;
+    }
+
+    .page-view {
+      display: none;
+      animation: fadeSlide 0.2s ease;
+    }
+
+    .page-view.active {
+      display: block;
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .register-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    @media (min-width: 880px) {
+      .register-grid {
+        grid-template-columns: 7fr 5fr;
+      }
+    }
+
+    .card-header {
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--bg-subtle);
+      border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    }
+
+    .card-title {
+      font-size: 15.5px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-main);
+    }
+
+    .card-body {
+      padding: 18px;
+    }
+
+    .date-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: #ffffff;
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 4px 10px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .date-pill input, .date-pill select {
+      border: none;
+      background: transparent;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      outline: none;
+      text-align: center;
+    }
+
+    .date-pill input.day-in { width: 28px; }
+    .date-pill input.year-in { width: 44px; }
+    .date-pill select { cursor: pointer; }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #334155;
+      margin-bottom: 7px;
+    }
+
+    .req-star {
+      color: var(--rose);
+      margin-right: 3px;
+    }
+
+    .input-box {
+      width: 100%;
+      border: 1.5px solid var(--border-strong);
+      background: var(--bg-subtle);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      font-size: 15px;
+      color: var(--text-main);
+      outline: none;
+      transition: all 0.16s ease;
+    }
+
+    .input-box:focus {
+      background: #ffffff;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+    }
+
+    .price-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .price-input {
+      width: 100%;
+      border: 1.5px solid var(--border-strong);
+      background: var(--bg-subtle);
+      border-radius: var(--radius-md);
+      padding: 13px 16px 13px 68px;
+      font-size: 20px;
+      font-weight: 800;
+      text-align: left;
+      direction: ltr;
+      color: var(--text-main);
+      outline: none;
+      transition: all 0.16s ease;
+    }
+
+    .price-input:focus {
+      background: #ffffff;
+      border-color: var(--emerald);
+      box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.14);
+    }
+
+    .price-unit {
+      position: absolute;
+      left: 14px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .price-words {
+      min-height: 20px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--emerald);
+      margin-top: 5px;
+    }
+
+    .wash-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .wash-btn {
+      border: 2px solid var(--border);
+      background: var(--bg-subtle);
+      border-radius: 14px;
+      padding: 12px 6px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      color: #334155;
+    }
+
+    .wash-btn:hover {
+      border-color: #93c5fd;
+      background: #ffffff;
+    }
+
+    .wash-icon-box {
+      width: 50px;
+      height: 44px;
+      border-radius: 12px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.16s ease;
+    }
+
+    .wash-title {
+      font-size: 12.5px;
+      font-weight: 800;
+      text-align: center;
+      line-height: 1.3;
+    }
+
+    .wash-sub {
+      font-size: 10.5px;
+      color: var(--text-muted);
+    }
+
+    .wash-btn[data-type="روشویی"].selected {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: #1e40af;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.12);
+    }
+    .wash-btn[data-type="روشویی"].selected .wash-icon-box {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .wash-btn[data-type="توشویی"].selected {
+      border-color: var(--amber);
+      background: var(--amber-soft);
+      color: #92400e;
+      box-shadow: 0 4px 12px rgba(217, 119, 6, 0.12);
+    }
+    .wash-btn[data-type="توشویی"].selected .wash-icon-box {
+      background: var(--amber);
+      border-color: var(--amber);
+      color: #ffffff;
+    }
+
+    .wash-btn[data-type="روشویی و توشویی"].selected {
+      border-color: var(--indigo);
+      background: var(--indigo-soft);
+      color: #3730a3;
+      box-shadow: 0 4px 12px rgba(79, 70, 229, 0.12);
+    }
+    .wash-btn[data-type="روشویی و توشویی"].selected .wash-icon-box {
+      background: var(--indigo);
+      border-color: var(--indigo);
+      color: #ffffff;
+    }
+
+    .btn-submit {
+      width: 100%;
+      border: none;
+      background: var(--emerald);
+      color: #ffffff;
+      border-radius: 14px;
+      padding: 15px 18px;
+      font-size: 15.5px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 6px 16px rgba(5, 150, 105, 0.25);
+      transition: all 0.16s ease;
+    }
+
+    .btn-submit:hover {
+      background: var(--emerald-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-submit:active {
+      transform: translateY(0);
+    }
+
+    .quick-footer {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .link-btn {
+      border: none;
+      background: transparent;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 12.5px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .calc-card {
+      background: #0f172a;
+      color: #f8fafc;
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .calc-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .calc-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: #cbd5e1;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .calc-screen {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+      text-align: left;
+      direction: ltr;
+    }
+
+    .calc-expr {
+      min-height: 18px;
+      font-size: 12px;
+      color: #94a3b8;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .calc-val {
+      font-size: 28px;
+      font-weight: 800;
+      color: #ffffff;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      margin-top: 2px;
+    }
+
+    .calc-keys {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      direction: ltr;
+    }
+
+    .c-key {
+      border: none;
+      border-radius: 11px;
+      padding: 12px 6px;
+      font-size: 16.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.08s ease, background 0.14s ease;
+    }
+
+    .c-key:active {
+      transform: scale(0.95);
+    }
+
+    .c-num { background: #1e293b; color: #f8fafc; }
+    .c-num:hover { background: #334155; }
+    .c-op { background: #1d4ed8; color: #ffffff; }
+    .c-op:hover { background: #2563eb; }
+    .c-fn { background: #334155; color: #e2e8f0; }
+    .c-fn:hover { background: #475569; }
+    .c-clr { background: rgba(225, 29, 72, 0.22); color: #fda4af; }
+    .c-clr:hover { background: rgba(225, 29, 72, 0.35); }
+    .c-eq { background: #059669; color: #ffffff; }
+    .c-eq:hover { background: #10b981; }
+
+    .btn-transfer {
+      width: 100%;
+      margin-top: 12px;
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      background: rgba(16, 185, 129, 0.16);
+      color: #6ee7b7;
+      border-radius: 12px;
+      padding: 11px 14px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      transition: all 0.16s ease;
+    }
+
+    .btn-transfer:hover {
+      background: rgba(16, 185, 129, 0.26);
+      color: #ffffff;
+    }
+
+    .list-toolbar {
+      padding: 14px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .month-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .icon-btn {
+      width: 36px;
+      height: 36px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-subtle);
+      color: var(--text-main);
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .icon-btn:hover {
+      background: var(--primary-soft);
+      border-color: var(--primary-border);
+      color: var(--primary);
+    }
+
+    .select-pill {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-subtle);
+      color: var(--text-main);
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-size: 13.5px;
+      font-weight: 700;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .action-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .tool-btn {
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      color: #334155;
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.15s ease;
+    }
+
+    .tool-btn:hover {
+      background: var(--bg-subtle);
+      border-color: #94a3b8;
+    }
+
+    .tool-btn.excel {
+      background: var(--emerald-soft);
+      border-color: var(--emerald-border);
+      color: var(--emerald-hover);
+    }
+
+    .tool-btn.danger {
+      background: var(--rose-soft);
+      border-color: var(--rose-border);
+      color: var(--rose);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    @media (min-width: 780px) {
+      .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .stat-card {
+      padding: 15px 16px;
+    }
+
+    .stat-card.highlight {
+      background: linear-gradient(135deg, #059669 0%, #047857 100%);
+      color: #ffffff;
+      border: none;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .stat-card.highlight .stat-label {
+      color: #d1fae5;
+    }
+
+    .stat-val {
+      font-size: 21px;
+      font-weight: 900;
+      line-height: 1.2;
+    }
+
+    .stat-sub {
+      font-size: 11px;
+      color: var(--text-light);
+      margin-top: 4px;
+    }
+
+    .stat-card.highlight .stat-sub {
+      color: #a7f3d0;
+    }
+
+    .filter-bar {
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--bg-subtle);
+      border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    }
+
+    .search-box {
+      position: relative;
+      flex: 1;
+      min-width: 200px;
+      max-width: 340px;
+    }
+
+    .search-box input {
+      width: 100%;
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 8px 34px 8px 12px;
+      font-size: 13px;
+      outline: none;
+    }
+
+    .search-box input:focus {
+      border-color: var(--primary);
+    }
+
+    .search-icon {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-light);
+      pointer-events: none;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .f-pill {
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--text-muted);
+      border-radius: 99px;
+      padding: 5px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+
+    .f-pill.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .desktop-table-wrap {
+      display: none;
+      overflow-x: auto;
+    }
+
+    @media (min-width: 680px) {
+      .desktop-table-wrap {
+        display: block;
+      }
+      .mobile-cards-wrap {
+        display: none;
+      }
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: right;
+    }
+
+    th {
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    td {
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--border);
+      font-size: 13.5px;
+      vertical-align: middle;
+    }
+
+    tr:hover td {
+      background: #f8fafc;
+    }
+
+    tfoot td {
+      background: var(--emerald-soft);
+      font-weight: 800;
+      color: var(--emerald-hover);
+      border-top: 2px solid var(--emerald-border);
+      border-bottom: none;
+    }
+
+    .service-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 99px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .sb-ext { background: var(--primary-soft); color: #1d4ed8; border: 1px solid var(--primary-border); }
+    .sb-int { background: var(--amber-soft); color: #b45309; border: 1px solid var(--amber-border); }
+    .sb-both { background: var(--indigo-soft); color: #4338ca; border: 1px solid var(--indigo-border); }
+
+    .row-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .act-btn {
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text-muted);
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .act-btn.edit:hover { color: var(--primary); border-color: var(--primary-border); background: var(--primary-soft); }
+    .act-btn.del:hover { color: var(--rose); border-color: var(--rose-border); background: var(--rose-soft); }
+
+    .mobile-cards-wrap {
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .m-item {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 13px;
+      background: #ffffff;
+    }
+
+    .m-item-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .m-customer {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .m-date {
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+
+    .m-item-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .m-price {
+      font-size: 16px;
+      font-weight: 900;
+      color: var(--emerald);
+    }
+
+    .empty-box {
+      padding: 44px 16px;
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .empty-box h3 {
+      font-size: 15.5px;
+      color: var(--text-main);
+      margin: 10px 0 6px;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(15, 23, 42, 0.55);
+      backdrop-filter: blur(2px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #ffffff;
+      border-radius: 18px;
+      width: 100%;
+      max-width: 440px;
+      box-shadow: 0 20px 40px rgba(15, 23, 42, 0.25);
+      overflow: hidden;
+      animation: fadeSlide 0.18s ease;
+    }
+
+    .modal-head {
+      padding: 15px 18px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-weight: 800;
+      font-size: 15px;
+    }
+
+    .modal-body {
+      padding: 18px;
+    }
+
+    .modal-foot {
+      padding: 12px 18px;
+      background: var(--bg-subtle);
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 82px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #0f172a;
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 99px;
+      font-size: 13px;
+      font-weight: 700;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.25);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.22s ease;
+      z-index: 80;
+      white-space: nowrap;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (min-width: 680px) {
+      .toast {
+        bottom: 24px;
+      }
+    }
+
+    @media print {
+      .app-header, .mobile-tabbar, .list-toolbar, .filter-bar, .no-print, .toast {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .page-view {
+        display: none !important;
+      }
+      #page-list {
+        display: block !important;
+      }
+      .card {
+        box-shadow: none;
+        border: 1px solid #cbd5e1;
+      }
+      .desktop-table-wrap {
+        display: block !important;
+      }
+      .mobile-cards-wrap {
+        display: none !important;
+      }
+      .print-header {
+        display: block !important;
+        text-align: center;
+        margin-bottom: 16px;
+        padding-bottom: 10px;
+        border-bottom: 2px solid #0f172a;
+      }
+    }
+
+    .print-header {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 17h14v-5l-2.5-5h-9L5 12v5z"/>
+            <circle cx="7.5" cy="17" r="1.5"/>
+            <circle cx="16.5" cy="17" r="1.5"/>
+            <path d="M12 2v3M8 3l1 2M16 3l-1 2"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">حساب ماهانه کارواش</div>
+          <div class="brand-sub">ثبت سریع و گزارش‌گیری ماهانه</div>
+        </div>
+      </div>
+
+      <nav class="top-nav" aria-label="منوی اصلی">
+        <button type="button" class="nav-btn active" id="nav-register" onclick="switchPage('register')">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+          <span>ثبت جدید</span>
+        </button>
+        <button type="button" class="nav-btn" id="nav-list" onclick="switchPage('list')">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+          <span>لیست حساب‌ها</span>
+          <span class="badge-count" id="desktop-month-badge">۰</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ==================== صفحه ۱: ثبت جدید + ماشین‌حساب ==================== -->
+    <section id="page-register" class="page-view active">
+      <div class="register-grid">
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+              <span>ثبت شستشوی جدید</span>
+            </div>
+
+            <div class="date-pill" title="تاریخ شمسی">
+              <span>تاریخ:</span>
+              <input type="number" id="reg-day" class="day-in" min="1" max="31" aria-label="روز" />
+              <span>/</span>
+              <select id="reg-month" aria-label="ماه"></select>
+              <span>/</span>
+              <input type="number" id="reg-year" class="year-in" min="1390" max="1450" aria-label="سال" />
+            </div>
+          </div>
+
+          <div class="card-body">
+            <form id="register-form" onsubmit="handleCreateRecord(event)" autocomplete="off">
+
+              <div class="form-group">
+                <label class="form-label" for="customer-name">
+                  <span>نام مشتری <span class="req-star">*</span></span>
+                </label>
+                <input
+                  type="text"
+                  id="customer-name"
+                  class="input-box"
+                  list="customers-datalist"
+                  placeholder="مثلاً: آقای رضایی یا پلاک خودرو..."
+                  required
+                />
+                <datalist id="customers-datalist"></datalist>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">
+                  <span>نوع شستشو <span class="req-star">*</span></span>
+                </label>
+                <div class="wash-grid" id="wash-selector">
+
+                  <button type="button" class="wash-btn selected" data-type="روشویی" onclick="selectWashType('روشویی', 'wash-selector')">
+                    <div class="wash-icon-box">
+                      <svg width="32" height="28" viewBox="0 0 36 30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M10 3.5c0 0-2 2.3-2 3.6a2 2 0 0 0 4 0c0-1.3-2-3.6-2-3.6z" fill="currentColor" stroke="none"/>
+                        <path d="M18 2c0 0-2 2.3-2 3.6a2 2 0 0 0 4 0c0-1.3-2-3.6-2-3.6z" fill="currentColor" stroke="none"/>
+                        <path d="M26 3.5c0 0-2 2.3-2 3.6a2 2 0 0 0 4 0c0-1.3-2-3.6-2-3.6z" fill="currentColor" stroke="none"/>
+                        <path d="M4 19l2.5-6.5C7.2 10.8 8.8 10 10.6 10h14.8c1.8 0 3.4.8 4.1 2.5L32 19v5h-3.5v-2h-21v2H4v-5z"/>
+                        <path d="M8.5 14h19"/>
+                        <circle cx="9.5" cy="18.5" r="1.4" fill="currentColor" stroke="none"/>
+                        <circle cx="26.5" cy="18.5" r="1.4" fill="currentColor" stroke="none"/>
+                      </svg>
+                    </div>
+                    <span class="wash-title">روشویی</span>
+                    <span class="wash-sub">بیرون ماشین</span>
+                  </button>
+
+                  <button type="button" class="wash-btn" data-type="توشویی" onclick="selectWashType('توشویی', 'wash-selector')">
+                    <div class="wash-icon-box">
+                      <svg width="32" height="28" viewBox="0 0 36 30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 15C8 11.5 28 11.5 32 15"/>
+                        <rect x="14" y="4.5" width="8" height="3.2" rx="1.6"/>
+                        <line x1="18" y1="3" x2="18" y2="4.5"/>
+                        <circle cx="11.5" cy="20.5" r="6"/>
+                        <circle cx="11.5" cy="20.5" r="1.5" fill="currentColor" stroke="none"/>
+                        <line x1="6" y1="20.5" x2="10" y2="20.5"/>
+                        <line x1="13" y1="20.5" x2="17" y2="20.5"/>
+                        <line x1="11.5" y1="22" x2="11.5" y2="26"/>
+                        <circle cx="25.5" cy="18" r="1.8"/>
+                        <line x1="25.5" y1="19.8" x2="25.5" y2="25.5"/>
+                      </svg>
+                    </div>
+                    <span class="wash-title">توشویی</span>
+                    <span class="wash-sub">داخل ماشین</span>
+                  </button>
+
+                  <button type="button" class="wash-btn" data-type="روشویی و توشویی" onclick="selectWashType('روشویی و توشویی', 'wash-selector')">
+                    <div class="wash-icon-box">
+                      <svg width="32" height="28" viewBox="0 0 36 30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 16l2-5.5C5.6 9 7 8.3 8.6 8.3h11.8c1.6 0 3 .7 3.6 2.2L26 16v4H3v-4z"/>
+                        <path d="M14.5 2.5c0 0-1.6 1.8-1.6 2.9a1.6 1.6 0 0 0 3.2 0c0-1.1-1.6-2.9-1.6-2.9z" fill="currentColor" stroke="none"/>
+                        <circle cx="26.5" cy="21.5" r="6" fill="#ffffff"/>
+                        <circle cx="26.5" cy="21.5" r="6"/>
+                        <circle cx="26.5" cy="21.5" r="1.3" fill="currentColor" stroke="none"/>
+                        <line x1="21" y1="21.5" x2="25" y2="21.5"/>
+                        <line x1="28" y1="21.5" x2="32" y2="21.5"/>
+                        <line x1="26.5" y1="23" x2="26.5" y2="27"/>
+                      </svg>
+                    </div>
+                    <span class="wash-title">روشویی و توشویی</span>
+                    <span class="wash-sub">کامل بیرون و داخل</span>
+                  </button>
+
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="price-input">
+                  <span>قیمت (تومان) <span class="req-star">*</span></span>
+                </label>
+                <div class="price-wrap">
+                  <input
+                    type="text"
+                    inputmode="numeric"
+                    id="price-input"
+                    class="price-input"
+                    placeholder="مثلاً: 150,000"
+                    oninput="handlePriceTyping(this, 'price-words')"
+                    required
+                  />
+                  <span class="price-unit">تومان</span>
+                </div>
+                <div class="price-words" id="price-words"></div>
+              </div>
+
+              <button type="submit" class="btn-submit">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>ثبت در لیست حساب ماهانه</span>
+              </button>
+
+            </form>
+
+            <div class="quick-footer">
+              <span id="last-saved-hint">آماده ثبت قبض جدید</span>
+              <button type="button" class="link-btn" onclick="switchPage('list')">
+                <span>مشاهده لیست این ماه</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="calc-card" aria-label="ماشین حساب">
+          <div class="calc-top">
+            <div class="calc-label">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="16" y1="14" x2="16" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg>
+              <span>ماشین‌حساب سریع</span>
+            </div>
+            <span style="font-size: 11px; color: #64748b;">محاسبه جمع و تخفیف</span>
+          </div>
+
+          <div class="calc-screen">
+            <div class="calc-expr" id="calc-expr">&nbsp;</div>
+            <div class="calc-val" id="calc-display">0</div>
+          </div>
+
+          <div class="calc-keys">
+            <button type="button" class="c-key c-clr" onclick="calcClear()">C</button>
+            <button type="button" class="c-key c-fn" onclick="calcBackspace()">⌫</button>
+            <button type="button" class="c-key c-fn" onclick="calcPercent()">%</button>
+            <button type="button" class="c-key c-op" onclick="calcOp('/')">÷</button>
+
+            <button type="button" class="c-key c-num" onclick="calcDigit('7')">7</button>
+            <button type="button" class="c-key c-num" onclick="calcDigit('8')">8</button>
+            <button type="button" class="c-key c-num" onclick="calcDigit('9')">9</button>
+            <button type="button" class="c-key c-op" onclick="calcOp('*')">×</button>
+
+            <button type="button" class="c-key c-num" onclick="calcDigit('4')">4</button>
+            <button type="button" class="c-key c-num" onclick="calcDigit('5')">5</button>
+            <button type="button" class="c-key c-num" onclick="calcDigit('6')">6</button>
+            <button type="button" class="c-key c-op" onclick="calcOp('-')">−</button>
+
+            <button type="button" class="c-key c-num" onclick="calcDigit('1')">1</button>
+            <button type="button" class="c-key c-num" onclick="calcDigit('2')">2</button>
+            <button type="button" class="c-key c-num" onclick="calcDigit('3')">3</button>
+            <button type="button" class="c-key c-op" onclick="calcOp('+')">+</button>
+
+            <button type="button" class="c-key c-num" onclick="calcDigit('0')">0</button>
+            <button type="button" class="c-key c-num" onclick="calcTripleZero()">000</button>
+            <button type="button" class="c-key c-num" onclick="calcDot()">.</button>
+            <button type="button" class="c-key c-eq" onclick="calcEquals()">=</button>
+          </div>
+
+          <button type="button" class="btn-transfer" onclick="transferCalcToPrice()">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+            <span>انتقال عدد به فیلد قیمت</span>
+          </button>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- ==================== صفحه ۲: لیست حساب‌های ماهانه ==================== -->
+    <section id="page-list" class="page-view">
+
+      <div class="print-header">
+        <h2>گزارش حساب ماهانه کارواش</h2>
+        <p id="print-subtitle"></p>
+      </div>
+
+      <div class="card list-toolbar">
+        <div class="month-nav">
+          <button type="button" class="icon-btn" onclick="changeViewMonth(-1)" title="ماه قبل" aria-label="ماه قبل">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+          <select id="view-month" class="select-pill" onchange="renderListPage()" aria-label="انتخاب ماه"></select>
+          <select id="view-year" class="select-pill" onchange="renderListPage()" aria-label="انتخاب سال"></select>
+          <button type="button" class="icon-btn" onclick="changeViewMonth(1)" title="ماه بعد" aria-label="ماه بعد">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+        </div>
+
+        <div class="action-group">
+          <button type="button" class="tool-btn excel" onclick="exportCSV()">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>خروجی اکسل</span>
+          </button>
+          <button type="button" class="tool-btn" onclick="window.print()">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            <span>چاپ گزارش</span>
+          </button>
+          <button type="button" class="tool-btn" onclick="backupJSON()">
+            <span>پشتیبان‌گیری</span>
+          </button>
+          <label class="tool-btn" style="cursor:pointer;">
+            <span>بازیابی</span>
+            <input type="file" accept=".json,application/json" style="display:none;" onchange="restoreJSON(event)" />
+          </label>
+          <button type="button" class="tool-btn danger" onclick="openClearModal()">
+            <span>پاک‌سازی</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="card stat-card highlight">
+          <div class="stat-label">
+            <span>جمع کل درآمد ماه</span>
+          </div>
+          <div class="stat-val" id="stat-total-amount">۰ تومان</div>
+          <div class="stat-sub" id="stat-total-count">۰ خودرو ثبت شده</div>
+        </div>
+
+        <div class="card stat-card">
+          <div class="stat-label">
+            <span>روشویی (بیرون)</span>
+            <span style="color:#2563eb; font-weight:800;" id="stat-ext-count">۰ عدد</span>
+          </div>
+          <div class="stat-val" style="font-size:18px;" id="stat-ext-amount">۰ تومان</div>
+          <div class="stat-sub">جمع مبلغ روشویی</div>
+        </div>
+
+        <div class="card stat-card">
+          <div class="stat-label">
+            <span>توشویی (داخل)</span>
+            <span style="color:#d97706; font-weight:800;" id="stat-int-count">۰ عدد</span>
+          </div>
+          <div class="stat-val" style="font-size:18px;" id="stat-int-amount">۰ تومان</div>
+          <div class="stat-sub">جمع مبلغ توشویی</div>
+        </div>
+
+        <div class="card stat-card">
+          <div class="stat-label">
+            <span>روشویی و توشویی</span>
+            <span style="color:#4f46e5; font-weight:800;" id="stat-both-count">۰ عدد</span>
+          </div>
+          <div class="stat-val" style="font-size:18px;" id="stat-both-amount">۰ تومان</div>
+          <div class="stat-sub">جمع مبلغ شستشوی کامل</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="filter-bar">
+          <div class="search-box">
+            <span class="search-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </span>
+            <input type="text" id="search-input" placeholder="جستجوی نام مشتری..." oninput="renderListPage()" />
+          </div>
+
+          <div class="filter-pills" id="filter-pills">
+            <button type="button" class="f-pill active" data-filter="all" onclick="setTypeFilter('all')">همه</button>
+            <button type="button" class="f-pill" data-filter="روشویی" onclick="setTypeFilter('روشویی')">روشویی</button>
+            <button type="button" class="f-pill" data-filter="توشویی" onclick="setTypeFilter('توشویی')">توشویی</button>
+            <button type="button" class="f-pill" data-filter="روشویی و توشویی" onclick="setTypeFilter('روشویی و توشویی')">روشویی و توشویی</button>
+          </div>
+        </div>
+
+        <div class="desktop-table-wrap" id="desktop-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:52px;">ردیف</th>
+                <th>نام مشتری</th>
+                <th>نوع شستشو</th>
+                <th>تاریخ</th>
+                <th>مبلغ (تومان)</th>
+                <th class="no-print" style="width:92px; text-align:center;">عملیات</th>
+              </tr>
+            </thead>
+            <tbody id="records-tbody"></tbody>
+            <tfoot id="records-tfoot"></tfoot>
+          </table>
+        </div>
+
+        <div class="mobile-cards-wrap" id="mobile-cards-wrap"></div>
+
+        <div class="empty-box" id="empty-state" style="display:none;">
+          <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          <h3>هیچ موردی در این ماه ثبت نشده است</h3>
+          <p style="font-size:13px; margin-bottom:14px;">برای ثبت اولین شستشو به صفحه ثبت جدید بروید.</p>
+          <button type="button" class="btn-submit" style="width:auto; display:inline-flex; padding:10px 20px; font-size:13.5px;" onclick="switchPage('register')">
+            <span>+ ثبت شستشوی جدید</span>
+          </button>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <nav class="mobile-tabbar" aria-label="ناوبری پایین">
+    <button type="button" class="mob-tab active" id="mob-register" onclick="switchPage('register')">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+      <span>ثبت جدید</span>
+    </button>
+    <button type="button" class="mob-tab" id="mob-list" onclick="switchPage('list')">
+      <span class="mob-badge" id="mobile-month-badge">۰</span>
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+      <span>لیست حساب‌ها</span>
+    </button>
+  </nav>
+
+  <!-- ==================== مودال ویرایش ==================== -->
+  <div class="modal-backdrop" id="edit-modal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <span>ویرایش اطلاعات ثبت‌شده</span>
+        <button type="button" class="icon-btn" style="width:30px;height:30px;" onclick="closeModal('edit-modal')">✕</button>
+      </div>
+      <div class="modal-body">
+        <input type="hidden" id="edit-id" />
+
+        <div class="form-group">
+          <label class="form-label" for="edit-name">نام مشتری</label>
+          <input type="text" id="edit-name" class="input-box" />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">نوع شستشو</label>
+          <div class="wash-grid" id="edit-wash-selector">
+            <button type="button" class="wash-btn" data-type="روشویی" onclick="selectWashType('روشویی', 'edit-wash-selector')">
+              <span class="wash-title">روشویی</span>
+              <span class="wash-sub">بیرون</span>
+            </button>
+            <button type="button" class="wash-btn" data-type="توشویی" onclick="selectWashType('توشویی', 'edit-wash-selector')">
+              <span class="wash-title">توشویی</span>
+              <span class="wash-sub">داخل</span>
+            </button>
+            <button type="button" class="wash-btn" data-type="روشویی و توشویی" onclick="selectWashType('روشویی و توشویی', 'edit-wash-selector')">
+              <span class="wash-title">روشویی و توشویی</span>
+              <span class="wash-sub">کامل</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">تاریخ شمسی</label>
+          <div style="display:grid; grid-template-columns:1fr 2fr 1.3fr; gap:8px;">
+            <input type="number" id="edit-day" class="input-box" style="padding:9px; text-align:center;" min="1" max="31" />
+            <select id="edit-month" class="input-box" style="padding:9px;"></select>
+            <input type="number" id="edit-year" class="input-box" style="padding:9px; text-align:center;" min="1390" max="1450" />
+          </div>
+        </div>
+
+        <div class="form-group" style="margin-bottom:0;">
+          <label class="form-label" for="edit-price">قیمت (تومان)</label>
+          <div class="price-wrap">
+            <input type="text" inputmode="numeric" id="edit-price" class="price-input" oninput="handlePriceTyping(this, 'edit-price-words')" />
+            <span class="price-unit">تومان</span>
+          </div>
+          <div class="price-words" id="edit-price-words"></div>
+        </div>
+      </div>
+      <div class="modal-foot">
+        <button type="button" class="tool-btn" onclick="closeModal('edit-modal')">انصراف</button>
+        <button type="button" class="btn-submit" style="width:auto; padding:9px 20px; font-size:13.5px;" onclick="saveEditRecord()">ذخیره تغییرات</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== مودال حذف / پاک‌سازی ==================== -->
+  <div class="modal-backdrop" id="confirm-modal">
+    <div class="modal-box" style="max-width:380px;">
+      <div class="modal-head">
+        <span id="confirm-title" style="color:var(--rose);">تایید حذف</span>
+        <button type="button" class="icon-btn" style="width:30px;height:30px;" onclick="closeModal('confirm-modal')">✕</button>
+      </div>
+      <div class="modal-body">
+        <p id="confirm-msg" style="font-size:14px; color:#334155;"></p>
+      </div>
+      <div class="modal-foot">
+        <button type="button" class="tool-btn" onclick="closeModal('confirm-modal')">انصراف</button>
+        <button type="button" class="tool-btn danger" style="background:var(--rose); color:#ffffff; border-color:var(--rose);" id="confirm-ok-btn">بله، حذف شود</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const STORAGE_KEY = 'carwash_monthly_ledger_v3';
+    const PERSIAN_MONTHS = [
+      'فروردین', 'اردیبهشت', 'خرداد', 'تیر', 'مرداد', 'شهریور',
+      'مهر', 'آبان', 'آذر', 'دی', 'بهمن', 'اسفند'
+    ];
+
+    let records = [];
+    let selectedWashType = 'روشویی';
+    let editWashType = 'روشویی';
+    let activeFilter = 'all';
+
+    function gregorianToJalali(gy, gm, gd) {
+      const g_d_m = [0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334];
+      let gy2 = (gm > 2) ? (gy + 1) : gy;
+      let days = 355666 + (365 * gy) + Math.floor((gy2 + 3) / 4) - Math.floor((gy2 + 99) / 100) + Math.floor((gy2 + 399) / 400) + gd + g_d_m[gm - 1];
+      let jy = -1595 + (33 * Math.floor(days / 12053));
+      days %= 12053;
+      jy += 4 * Math.floor(days / 1461);
+      days %= 1461;
+      if (days > 365) {
+        jy += Math.floor((days - 1) / 365);
+        days = (days - 1) % 365;
+      }
+      let jm = (days < 186) ? 1 + Math.floor(days / 31) : 7 + Math.floor((days - 186) / 30);
+      let jd = 1 + ((days < 186) ? (days % 31) : ((days - 186) % 30));
+      return { year: jy, month: jm, day: jd };
+    }
+
+    function getTodayJalali() {
+      const now = new Date();
+      return gregorianToJalali(now.getFullYear(), now.getMonth() + 1, now.getDate());
+    }
+
+    function toPersianDigits(val) {
+      const map = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
+      return String(val).replace(/\d/g, d => map[d]);
+    }
+
+    function toEnglishDigits(str) {
+      const pMap = {'۰':'0','۱':'1','۲':'2','۳':'3','۴':'4','۵':'5','۶':'6','۷':'7','۸':'8','۹':'9'};
+      const aMap = {'٠':'0','١':'1','٢':'2','٣':'3','٤':'4','٥':'5','٦':'6','٧':'7','٨':'8','٩':'9'};
+      return String(str)
+        .replace(/[۰-۹]/g, c => pMap[c])
+        .replace(/[٠-٩]/g, c => aMap[c]);
+    }
+
+    function formatMoney(num) {
+      const n = Math.round(Number(num) || 0);
+      return toPersianDigits(n.toLocaleString('en-US'));
+    }
+
+    function parseMoney(str) {
+      const cleaned = toEnglishDigits(str).replace(/[^\d]/g, '');
+      return cleaned ? parseInt(cleaned, 10) : 0;
+    }
+
+    function numberToPersianWords(num) {
+      if (!num || num <= 0) return '';
+      if (num >= 1000000000) return formatMoney(num) + ' تومان';
+      const yekan = ['', 'یک', 'دو', 'سه', 'چهار', 'پنج', 'شش', 'هفت', 'هشت', 'نه'];
+      const dahgan = ['', '', 'بیست', 'سی', 'چهل', 'پنجاه', 'شصت', 'هفتاد', 'هشتاد', 'نود'];
+      const dah_ta_nozdah = ['ده', 'یازده', 'دوازده', 'سیزده', 'چهارده', 'پانزده', 'شانزده', 'هفده', 'هجده', 'نوزده'];
+      const sadgan = ['', 'یکصد', 'دویست', 'سیصد', 'چهارصد', 'پانصد', 'ششصد', 'هفتصد', 'هشتصد', 'نهصد'];
+
+      function threeDigits(n) {
+        let parts = [];
+        let s = Math.floor(n / 100);
+        let d = Math.floor((n % 100) / 10);
+        let y = n % 10;
+        if (s > 0) parts.push(sadgan[s]);
+        if (d === 1) {
+          parts.push(dah_ta_nozdah[y]);
+        } else {
+          if (d > 1) parts.push(dahgan[d]);
+          if (y > 0) parts.push(yekan[y]);
+        }
+        return parts.join(' و ');
+      }
+
+      let chunks = [];
+      let mil = Math.floor(num / 1000000);
+      let tho = Math.floor((num % 1000000) / 1000);
+      let rem = num % 1000;
+      if (mil > 0) chunks.push(threeDigits(mil) + ' میلیون');
+      if (tho > 0) chunks.push(threeDigits(tho) + ' هزار');
+      if (rem > 0) chunks.push(threeDigits(rem));
+      return 'معادل: ' + chunks.join(' و ') + ' تومان';
+    }
+
+    function escapeHTML(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function loadData() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        records = raw ? JSON.parse(raw) : [];
+        if (!Array.isArray(records)) records = [];
+      } catch (e) {
+        records = [];
+      }
+    }
+
+    function saveData() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(records));
+      updateBadges();
+      updateCustomerDatalist();
+    }
+
+    function updateBadges() {
+      const m = parseInt(document.getElementById('view-month').value, 10) || getTodayJalali().month;
+      const y = parseInt(document.getElementById('view-year').value, 10) || getTodayJalali().year;
+      const count = records.filter(r => r.month === m && r.year === y).length;
+      const pCount = toPersianDigits(count);
+      document.getElementById('desktop-month-badge').textContent = pCount;
+      document.getElementById('mobile-month-badge').textContent = pCount;
+    }
+
+    function updateCustomerDatalist() {
+      const dl = document.getElementById('customers-datalist');
+      const uniqueNames = [...new Set(records.map(r => r.customerName.trim()).filter(Boolean))];
+      dl.innerHTML = uniqueNames.map(name => `<option value="${escapeHTML(name)}"></option>`).join('');
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.remove('show'), 2600);
+    }
+
+    function switchPage(pageName) {
+      const isList = pageName === 'list';
+      document.getElementById('page-register').classList.toggle('active', !isList);
+      document.getElementById('page-list').classList.toggle('active', isList);
+
+      document.getElementById('nav-register').classList.toggle('active', !isList);
+      document.getElementById('nav-list').classList.toggle('active', isList);
+
+      document.getElementById('mob-register').classList.toggle('active', !isList);
+      document.getElementById('mob-list').classList.toggle('active', isList);
+
+      if (location.hash !== '#' + pageName) {
+        history.replaceState(null, '', '#' + pageName);
+      }
+
+      if (isList) {
+        renderListPage();
+      } else {
+        updateBadges();
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    window.addEventListener('hashchange', () => {
+      const h = location.hash.replace('#', '');
+      if (h === 'list' || h === 'register') {
+        switchPage(h);
+      }
+    });
+
+    function selectWashType(type, containerId) {
+      if (containerId === 'wash-selector') {
+        selectedWashType = type;
+      } else {
+        editWashType = type;
+      }
+      const buttons = document.querySelectorAll(`#${containerId} .wash-btn`);
+      buttons.forEach(btn => {
+        btn.classList.toggle('selected', btn.getAttribute('data-type') === type);
+      });
+    }
+
+    function handlePriceTyping(inputEl, wordsElId) {
+      const num = parseMoney(inputEl.value);
+      inputEl.value = num > 0 ? num.toLocaleString('en-US') : '';
+      document.getElementById(wordsElId).textContent = numberToPersianWords(num);
+    }
+
+    function handleCreateRecord(e) {
+      e.preventDefault();
+      const nameEl = document.getElementById('customer-name');
+      const priceEl = document.getElementById('price-input');
+      const customerName = nameEl.value.trim();
+      const price = parseMoney(priceEl.value);
+      const day = Math.min(31, Math.max(1, parseInt(document.getElementById('reg-day').value, 10) || 1));
+      const month = parseInt(document.getElementById('reg-month').value, 10);
+      const year = parseInt(document.getElementById('reg-year').value, 10) || getTodayJalali().year;
+
+      if (!customerName) {
+        showToast('لطفاً نام مشتری را وارد کنید');
+        nameEl.focus();
+        return;
+      }
+      if (!price || price <= 0) {
+        showToast('لطفاً قیمت را وارد کنید');
+        priceEl.focus();
+        return;
+      }
+
+      const newItem = {
+        id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
+        customerName,
+        washType: selectedWashType,
+        price,
+        day,
+        month,
+        year,
+        createdAt: Date.now()
+      };
+
+      records.unshift(newItem);
+
+      document.getElementById('view-month').value = String(month);
+      document.getElementById('view-year').value = String(year);
+      saveData();
+
+      nameEl.value = '';
+      priceEl.value = '';
+      document.getElementById('price-words').textContent = '';
+      document.getElementById('last-saved-hint').textContent =
+        `آخرین ثبت: ${customerName} (${formatMoney(price)} تومان)`;
+
+      showToast(`ثبت شد: ${customerName} - ${formatMoney(price)} تومان`);
+      nameEl.focus();
+    }
+
+    let calcCurrent = '0';
+    let calcPrev = null;
+    let calcOperator = null;
+    let calcResetNext = false;
+
+    function updateCalcUI() {
+      const disp = document.getElementById('calc-display');
+      const expr = document.getElementById('calc-expr');
+      const num = parseFloat(calcCurrent);
+      if (!isNaN(num) && !calcCurrent.endsWith('.')) {
+        disp.textContent = num.toLocaleString('en-US', { maximumFractionDigits: 4 });
+      } else {
+        disp.textContent = calcCurrent;
+      }
+      const opSymbol = { '+': '+', '-': '−', '*': '×', '/': '÷' }[calcOperator] || '';
+      expr.textContent = (calcPrev !== null && calcOperator)
+        ? `${calcPrev.toLocaleString('en-US')} ${opSymbol}`
+        : '\u00A0';
+    }
+
+    function calcDigit(d) {
+      if (calcResetNext) {
+        calcCurrent = d;
+        calcResetNext = false;
+      } else {
+        calcCurrent = (calcCurrent === '0') ? d : (calcCurrent.length < 13 ? calcCurrent + d : calcCurrent);
+      }
+      updateCalcUI();
+    }
+
+    function calcTripleZero() {
+      if (calcResetNext || calcCurrent === '0') {
+        calcCurrent = '0';
+        calcResetNext = false;
+      } else if (calcCurrent.length <= 10) {
+        calcCurrent += '000';
+      }
+      updateCalcUI();
+    }
+
+    function calcDot() {
+      if (calcResetNext) {
+        calcCurrent = '0.';
+        calcResetNext = false;
+      } else if (!calcCurrent.includes('.')) {
+        calcCurrent += '.';
+      }
+      updateCalcUI();
+    }
+
+    function calcClear() {
+      calcCurrent = '0';
+      calcPrev = null;
+      calcOperator = null;
+      calcResetNext = false;
+      updateCalcUI();
+    }
+
+    function calcBackspace() {
+      if (calcResetNext) {
+        calcClear();
+        return;
+      }
+      calcCurrent = calcCurrent.length > 1 ? calcCurrent.slice(0, -1) : '0';
+      updateCalcUI();
+    }
+
+    function calcPercent() {
+      const val = parseFloat(calcCurrent) || 0;
+      if (calcPrev !== null && calcOperator) {
+        calcCurrent = String((calcPrev * val) / 100);
+      } else {
+        calcCurrent = String(val / 100);
+      }
+      updateCalcUI();
+    }
+
+    function computeResult(a, b, op) {
+      if (op === '+') return a + b;
+      if (op === '-') return a - b;
+      if (op === '*') return a * b;
+      if (op === '/') return b === 0 ? 0 : a / b;
+      return b;
+    }
+
+    function calcOp(op) {
+      const currentVal = parseFloat(calcCurrent) || 0;
+      if (calcPrev !== null && calcOperator && !calcResetNext) {
+        calcPrev = computeResult(calcPrev, currentVal, calcOperator);
+        calcCurrent = String(calcPrev);
+      } else {
+        calcPrev = currentVal;
+      }
+      calcOperator = op;
+      calcResetNext = true;
+      updateCalcUI();
+    }
+
+    function calcEquals() {
+      if (calcPrev === null || !calcOperator) return;
+      const currentVal = parseFloat(calcCurrent) || 0;
+      const res = computeResult(calcPrev, currentVal, calcOperator);
+      calcCurrent = String(Math.round(res * 100) / 100);
+      calcPrev = null;
+      calcOperator = null;
+      calcResetNext = true;
+      updateCalcUI();
+    }
+
+    function transferCalcToPrice() {
+      if (calcPrev !== null && calcOperator && !calcResetNext) {
+        calcEquals();
+      }
+      const val = Math.round(Math.abs(parseFloat(calcCurrent) || 0));
+      if (val <= 0) {
+        showToast('عددی در ماشین‌حساب وجود ندارد');
+        return;
+      }
+      const priceInput = document.getElementById('price-input');
+      priceInput.value = val.toLocaleString('en-US');
+      document.getElementById('price-words').textContent = numberToPersianWords(val);
+      showToast(`${formatMoney(val)} تومان به فیلد قیمت منتقل شد`);
+      priceInput.focus();
+    }
+
+    function changeViewMonth(delta) {
+      const mEl = document.getElementById('view-month');
+      const yEl = document.getElementById('view-year');
+      let m = parseInt(mEl.value, 10) + delta;
+      let y = parseInt(yEl.value, 10);
+      if (m < 1) { m = 12; y -= 1; }
+      if (m > 12) { m = 1; y += 1; }
+      mEl.value = String(m);
+      if (![...yEl.options].some(o => Number(o.value) === y)) {
+        const opt = document.createElement('option');
+        opt.value = String(y);
+        opt.textContent = toPersianDigits(y);
+        yEl.appendChild(opt);
+      }
+      yEl.value = String(y);
+      renderListPage();
+    }
+
+    function setTypeFilter(filter) {
+      activeFilter = filter;
+      document.querySelectorAll('#filter-pills .f-pill').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-filter') === filter);
+      });
+      renderListPage();
+    }
+
+    function getWashBadgeHTML(type) {
+      if (type === 'روشویی') {
+        return `<span class="service-badge sb-ext">روشویی</span>`;
+      }
+      if (type === 'توشویی') {
+        return `<span class="service-badge sb-int">توشویی</span>`;
+      }
+      return `<span class="service-badge sb-both">روشویی و توشویی</span>`;
+    }
+
+    function renderListPage() {
+      const m = parseInt(document.getElementById('view-month').value, 10);
+      const y = parseInt(document.getElementById('view-year').value, 10);
+      const query = document.getElementById('search-input').value.trim().toLowerCase();
+
+      updateBadges();
+      document.getElementById('print-subtitle').textContent =
+        `ماه ${PERSIAN_MONTHS[m - 1]} سال ${toPersianDigits(y)}`;
+
+      const monthRecords = records.filter(r => r.month === m && r.year === y);
+
+      let totalSum = 0, extSum = 0, extCount = 0, intSum = 0, intCount = 0, bothSum = 0, bothCount = 0;
+      monthRecords.forEach(r => {
+        totalSum += r.price;
+        if (r.washType === 'روشویی') { extSum += r.price; extCount++; }
+        else if (r.washType === 'توشویی') { intSum += r.price; intCount++; }
+        else { bothSum += r.price; bothCount++; }
+      });
+
+      document.getElementById('stat-total-amount').textContent = `${formatMoney(totalSum)} تومان`;
+      document.getElementById('stat-total-count').textContent = `${toPersianDigits(monthRecords.length)} خودرو ثبت شده`;
+      document.getElementById('stat-ext-amount').textContent = `${formatMoney(extSum)} تومان`;
+      document.getElementById('stat-ext-count').textContent = `${toPersianDigits(extCount)} عدد`;
+      document.getElementById('stat-int-amount').textContent = `${formatMoney(intSum)} تومان`;
+      document.getElementById('stat-int-count').textContent = `${toPersianDigits(intCount)} عدد`;
+      document.getElementById('stat-both-amount').textContent = `${formatMoney(bothSum)} تومان`;
+      document.getElementById('stat-both-count').textContent = `${toPersianDigits(bothCount)} عدد`;
+
+      const filtered = monthRecords
+        .filter(r => activeFilter === 'all' || r.washType === activeFilter)
+        .filter(r => !query || r.customerName.toLowerCase().includes(query))
+        .sort((a, b) => (b.day - a.day) || (b.createdAt - a.createdAt));
+
+      const tbody = document.getElementById('records-tbody');
+      const tfoot = document.getElementById('records-tfoot');
+      const mobileWrap = document.getElementById('mobile-cards-wrap');
+      const emptyState = document.getElementById('empty-state');
+
+      if (filtered.length === 0) {
+        tbody.innerHTML = '';
+        tfoot.innerHTML = '';
+        mobileWrap.innerHTML = '';
+        emptyState.style.display = 'block';
+        return;
+      }
+
+      emptyState.style.display = 'none';
+      const filteredSum = filtered.reduce((acc, item) => acc + item.price, 0);
+
+      tbody.innerHTML = filtered.map((r, idx) => {
+        const dateStr = `${toPersianDigits(r.year)}/${toPersianDigits(String(r.month).padStart(2, '0'))}/${toPersianDigits(String(r.day).padStart(2, '0'))}`;
+        return `
+          <tr>
+            <td style="color:#64748b; font-weight:700;">${toPersianDigits(idx + 1)}</td>
+            <td style="font-weight:800;">${escapeHTML(r.customerName)}</td>
+            <td>${getWashBadgeHTML(r.washType)}</td>
+            <td style="color:#64748b; font-size:12.5px;">${dateStr}</td>
+            <td style="font-weight:900; color:#059669;">${formatMoney(r.price)}</td>
+            <td class="no-print" style="text-align:center;">
+              <div class="row-actions">
+                <button type="button" class="act-btn edit" onclick="openEditModal('${r.id}')" title="ویرایش">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+                </button>
+                <button type="button" class="act-btn del" onclick="confirmDeleteRecord('${r.id}')" title="حذف">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+                </button>
+              </div>
+            </td>
+          </tr>
+        `;
+      }).join('');
+
+      tfoot.innerHTML = `
+        <tr>
+          <td colspan="4">جمع لیست نمایش داده‌شده (${toPersianDigits(filtered.length)} مورد)</td>
+          <td colspan="2">${formatMoney(filteredSum)} تومان</td>
+        </tr>
+      `;
+
+      mobileWrap.innerHTML = filtered.map(r => {
+        const dateStr = `${toPersianDigits(r.day)} ${PERSIAN_MONTHS[r.month - 1]} ${toPersianDigits(r.year)}`;
+        return `
+          <div class="m-item">
+            <div class="m-item-top">
+              <div>
+                <div class="m-customer">${escapeHTML(r.customerName)}</div>
+                <div class="m-date">${dateStr}</div>
+              </div>
+              ${getWashBadgeHTML(r.washType)}
+            </div>
+            <div class="m-item-bottom">
+              <div class="m-price">${formatMoney(r.price)} <span style="font-size:11.5px; font-weight:600; color:#64748b;">تومان</span></div>
+              <div class="row-actions">
+                <button type="button" class="act-btn edit" onclick="openEditModal('${r.id}')" aria-label="ویرایش">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+                </button>
+                <button type="button" class="act-btn del" onclick="confirmDeleteRecord('${r.id}')" aria-label="حذف">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function openEditModal(id) {
+      const item = records.find(r => r.id === id);
+      if (!item) return;
+      document.getElementById('edit-id').value = item.id;
+      document.getElementById('edit-name').value = item.customerName;
+      document.getElementById('edit-day').value = item.day;
+      document.getElementById('edit-month').value = String(item.month);
+      document.getElementById('edit-year').value = item.year;
+      document.getElementById('edit-price').value = item.price.toLocaleString('en-US');
+      document.getElementById('edit-price-words').textContent = numberToPersianWords(item.price);
+      selectWashType(item.washType, 'edit-wash-selector');
+      document.getElementById('edit-modal').classList.add('open');
+    }
+
+    function saveEditRecord() {
+      const id = document.getElementById('edit-id').value;
+      const idx = records.findIndex(r => r.id === id);
+      if (idx === -1) return;
+
+      const customerName = document.getElementById('edit-name').value.trim();
+      const price = parseMoney(document.getElementById('edit-price').value);
+      const day = Math.min(31, Math.max(1, parseInt(document.getElementById('edit-day').value, 10) || 1));
+      const month = parseInt(document.getElementById('edit-month').value, 10);
+      const year = parseInt(document.getElementById('edit-year').value, 10) || getTodayJalali().year;
+
+      if (!customerName || price <= 0) {
+        showToast('نام مشتری و قیمت معتبر الزامی است');
+        return;
+      }
+
+      records[idx] = { ...records[idx], customerName, washType: editWashType, price, day, month, year };
+      saveData();
+      closeModal('edit-modal');
+      renderListPage();
+      showToast('تغییرات ذخیره شد');
+    }
+
+    function confirmDeleteRecord(id) {
+      const item = records.find(r => r.id === id);
+      if (!item) return;
+      document.getElementById('confirm-title').textContent = 'حذف رکورد';
+      document.getElementById('confirm-msg').textContent =
+        `آیا از حذف حساب «${item.customerName}» به مبلغ ${formatMoney(item.price)} تومان مطمئن هستید؟`;
+      const okBtn = document.getElementById('confirm-ok-btn');
+      okBtn.onclick = () => {
+        records = records.filter(r => r.id !== id);
+        saveData();
+        closeModal('confirm-modal');
+        renderListPage();
+        showToast('رکورد حذف شد');
+      };
+      document.getElementById('confirm-modal').classList.add('open');
+    }
+
+    function openClearModal() {
+      const m = parseInt(document.getElementById('view-month').value, 10);
+      const y = parseInt(document.getElementById('view-year').value, 10);
+      const monthCount = records.filter(r => r.month === m && r.year === y).length;
+      if (monthCount === 0) {
+        showToast('این ماه موردی برای پاک کردن ندارد');
+        return;
+      }
+      document.getElementById('confirm-title').textContent = 'پاک‌سازی حساب این ماه';
+      document.getElementById('confirm-msg').textContent =
+        `تمام ${toPersianDigits(monthCount)} مورد ثبت‌شده در ${PERSIAN_MONTHS[m - 1]} ${toPersianDigits(y)} حذف خواهند شد. ادامه می‌دهید؟`;
+      const okBtn = document.getElementById('confirm-ok-btn');
+      okBtn.onclick = () => {
+        records = records.filter(r => !(r.month === m && r.year === y));
+        saveData();
+        closeModal('confirm-modal');
+        renderListPage();
+        showToast('حساب این ماه پاک‌سازی شد');
+      };
+      document.getElementById('confirm-modal').classList.add('open');
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('open');
+    }
+
+    function downloadBlob(content, filename, mime) {
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    function exportCSV() {
+      const m = parseInt(document.getElementById('view-month').value, 10);
+      const y = parseInt(document.getElementById('view-year').value, 10);
+      const monthRecords = records.filter(r => r.month === m && r.year === y);
+      if (monthRecords.length === 0) {
+        showToast('داده‌ای برای خروجی اکسل در این ماه وجود ندارد');
+        return;
+      }
+      const headers = ['ردیف', 'نام مشتری', 'نوع شستشو', 'تاریخ', 'مبلغ (تومان)'];
+      const rows = monthRecords.map((r, i) => [
+        i + 1,
+        `"${r.customerName.replace(/"/g, '""')}"`,
+        `"${r.washType}"`,
+        `${r.year}/${String(r.month).padStart(2, '0')}/${String(r.day).padStart(2, '0')}`,
+        r.price
+      ]);
+      const total = monthRecords.reduce((s, r) => s + r.price, 0);
+      rows.push(['', '"جمع کل ماه"', '', '', total]);
+
+      const csvContent = '\uFEFF' + [headers.join(','), ...rows.map(e => e.join(','))].join('\n');
+      downloadBlob(csvContent, `Carwash-${y}-${m}.csv`, 'text/csv;charset=utf-8;');
+      showToast('فایل اکسل (CSV) دانلود شد');
+    }
+
+    function backupJSON() {
+      const jsonStr = JSON.stringify(records, null, 2);
+      const today = getTodayJalali();
+      downloadBlob(jsonStr, `Carwash-Backup-${today.year}-${today.month}-${today.day}.json`, 'application/json');
+      showToast('فایل پشتیبان ذخیره شد');
+    }
+
+    function restoreJSON(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        try {
+          const parsed = JSON.parse(e.target.result);
+          if (!Array.isArray(parsed)) throw new Error('invalid');
+          records = parsed;
+          saveData();
+          renderListPage();
+          showToast('اطلاعات با موفقیت بازیابی شد');
+        } catch (err) {
+          showToast('فایل پشتیبان معتبر نیست');
+        }
+        event.target.value = '';
+      };
+      reader.readAsText(file);
+    }
+
+    function initApp() {
+      const today = getTodayJalali();
+
+      ['reg-month', 'view-month', 'edit-month'].forEach(selId => {
+        const el = document.getElementById(selId);
+        el.innerHTML = PERSIAN_MONTHS.map((name, idx) =>
+          `<option value="${idx + 1}">${name}</option>`
+        ).join('');
+        el.value = String(today.month);
+      });
+
+      document.getElementById('reg-day').value = today.day;
+      document.getElementById('reg-year').value = today.year;
+
+      const viewYearEl = document.getElementById('view-year');
+      for (let y = today.year - 2; y <= today.year + 1; y++) {
+        const opt = document.createElement('option');
+        opt.value = String(y);
+        opt.textContent = toPersianDigits(y);
+        viewYearEl.appendChild(opt);
+      }
+      viewYearEl.value = String(today.year);
+
+      loadData();
+      updateBadges();
+      updateCustomerDatalist();
+
+      const initialHash = location.hash.replace('#', '');
+      if (initialHash === 'list') {
+        switchPage('list');
+      } else {
+        switchPage('register');
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', initApp);
+  </script>
+</body>
+</html>
