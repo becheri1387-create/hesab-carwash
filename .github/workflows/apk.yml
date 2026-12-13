@@ -67,8 +67,8 @@ jobs:
                   applicationId "com.carwash.hesab"
                   minSdk 21
                   targetSdk 34
-                  versionCode 1
-                  versionName "1.0"
+                  versionCode 2
+                  versionName "1.1"
               }
               buildTypes {
                   debug {
@@ -92,6 +92,7 @@ jobs:
           <?xml version="1.0" encoding="utf-8"?>
           <manifest xmlns:android="http://schemas.android.com/apk/res/android">
               <uses-permission android:name="android.permission.INTERNET" />
+              <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
               <application
                   android:allowBackup="true"
                   android:icon="@mipmap/ic_launcher"
@@ -114,18 +115,42 @@ jobs:
           package com.carwash.hesab;
 
           import android.app.Activity;
+          import android.content.ContentResolver;
+          import android.content.ContentValues;
+          import android.content.Context;
+          import android.content.Intent;
+          import android.net.Uri;
+          import android.os.Build;
           import android.os.Bundle;
+          import android.os.Environment;
+          import android.os.StrictMode;
+          import android.print.PrintAttributes;
+          import android.print.PrintDocumentAdapter;
+          import android.print.PrintManager;
+          import android.provider.MediaStore;
+          import android.webkit.JavascriptInterface;
+          import android.webkit.ValueCallback;
           import android.webkit.WebChromeClient;
           import android.webkit.WebSettings;
           import android.webkit.WebView;
           import android.webkit.WebViewClient;
+          import android.widget.Toast;
+
+          import java.io.File;
+          import java.io.FileOutputStream;
+          import java.io.OutputStream;
+          import java.nio.charset.StandardCharsets;
 
           public class MainActivity extends Activity {
               private WebView webView;
+              private ValueCallback<Uri[]> filePathCallback;
 
               @Override
               protected void onCreate(Bundle savedInstanceState) {
                   super.onCreate(savedInstanceState);
+                  StrictMode.VmPolicy.Builder builder = new StrictMode.VmPolicy.Builder();
+                  StrictMode.setVmPolicy(builder.build());
+
                   getWindow().setStatusBarColor(0xFF1E3A8A);
                   webView = new WebView(this);
                   WebSettings settings = webView.getSettings();
@@ -133,10 +158,144 @@ jobs:
                   settings.setDomStorageEnabled(true);
                   settings.setDatabaseEnabled(true);
                   settings.setAllowFileAccess(true);
-                  webView.setWebViewClient(new WebViewClient());
-                  webView.setWebChromeClient(new WebChromeClient());
+
+                  webView.addJavascriptInterface(new AndroidBridge(), "AndroidBridge");
+
+                  webView.setWebViewClient(new WebViewClient() {
+                      @Override
+                      public void onPageFinished(WebView view, String url) {
+                          super.onPageFinished(view, url);
+                          String jsHook =
+                              "(function() {" +
+                              "  if (window.__androidHooked) return;" +
+                              "  window.__androidHooked = true;" +
+                              "  const blobMap = {};" +
+                              "  const origCreate = URL.createObjectURL;" +
+                              "  URL.createObjectURL = function(obj) {" +
+                              "    const u = origCreate.call(URL, obj);" +
+                              "    if (obj instanceof Blob) { blobMap[u] = obj; }" +
+                              "    return u;" +
+                              "  };" +
+                              "  const origClick = HTMLAnchorElement.prototype.click;" +
+                              "  HTMLAnchorElement.prototype.click = function() {" +
+                              "    const href = this.getAttribute('href') || this.href || '';" +
+                              "    const fname = this.getAttribute('download') || this.download;" +
+                              "    if (fname && href.startsWith('blob:') && blobMap[href]) {" +
+                              "      const b = blobMap[href];" +
+                              "      b.text().then(function(txt) {" +
+                              "        if (window.AndroidBridge) {" +
+                              "          window.AndroidBridge.saveAndShareFile(txt, fname, b.type || 'text/csv');" +
+                              "        }" +
+                              "      });" +
+                              "      return;" +
+                              "    }" +
+                              "    return origClick.apply(this, arguments);" +
+                              "  };" +
+                              "  window.print = function() {" +
+                              "    if (window.AndroidBridge) {" +
+                              "      window.AndroidBridge.printPage();" +
+                              "    }" +
+                              "  };" +
+                              "})();";
+                          view.evaluateJavascript(jsHook, null);
+                      }
+                  });
+
+                  webView.setWebChromeClient(new WebChromeClient() {
+                      @Override
+                      public boolean onShowFileChooser(WebView webView, ValueCallback<Uri[]> callback, FileChooserParams params) {
+                          if (filePathCallback != null) {
+                              filePathCallback.onReceiveValue(null);
+                          }
+                          filePathCallback = callback;
+                          Intent intent = new Intent(Intent.ACTION_GET_CONTENT);
+                          intent.addCategory(Intent.CATEGORY_OPENABLE);
+                          intent.setType("*/*");
+                          startActivityForResult(Intent.createChooser(intent, "انتخاب فایل پشتیبان"), 1001);
+                          return true;
+                      }
+                  });
+
                   setContentView(webView);
                   webView.loadUrl("file:///android_asset/www/index.html");
+              }
+
+              @Override
+              protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+                  if (requestCode == 1001 && filePathCallback != null) {
+                      Uri[] results = null;
+                      if (resultCode == Activity.RESULT_OK && data != null && data.getData() != null) {
+                          results = new Uri[]{ data.getData() };
+                      }
+                      filePathCallback.onReceiveValue(results);
+                      filePathCallback = null;
+                  } else {
+                      super.onActivityResult(requestCode, resultCode, data);
+                  }
+              }
+
+              public class AndroidBridge {
+                  @JavascriptInterface
+                  public void saveAndShareFile(final String content, final String filename, final String mimeType) {
+                      runOnUiThread(() -> {
+                          try {
+                              String finalContent = content;
+                              if (filename != null && filename.endsWith(".csv") && !finalContent.startsWith("\uFEFF")) {
+                                  finalContent = "\uFEFF" + finalContent;
+                              }
+                              Uri fileUri = null;
+                              byte[] bytes = finalContent.getBytes(StandardCharsets.UTF_8);
+                              if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+                                  ContentValues values = new ContentValues();
+                                  values.put(MediaStore.Downloads.DISPLAY_NAME, filename);
+                                  values.put(MediaStore.Downloads.MIME_TYPE, mimeType);
+                                  values.put(MediaStore.Downloads.IS_PENDING, 1);
+                                  ContentResolver resolver = getContentResolver();
+                                  Uri collection = MediaStore.Downloads.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY);
+                                  fileUri = resolver.insert(collection, values);
+                                  if (fileUri != null) {
+                                      try (OutputStream os = resolver.openOutputStream(fileUri)) {
+                                          if (os != null) os.write(bytes);
+                                      }
+                                      values.clear();
+                                      values.put(MediaStore.Downloads.IS_PENDING, 0);
+                                      resolver.update(fileUri, values, null, null);
+                                  }
+                              } else {
+                                  File downloadsDir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS);
+                                  if (!downloadsDir.exists()) downloadsDir.mkdirs();
+                                  File outFile = new File(downloadsDir, filename);
+                                  try (FileOutputStream fos = new FileOutputStream(outFile)) {
+                                      fos.write(bytes);
+                                  }
+                                  fileUri = Uri.fromFile(outFile);
+                              }
+
+                              Toast.makeText(MainActivity.this, "در پوشه Download ذخیره شد: " + filename, Toast.LENGTH_LONG).show();
+
+                              if (fileUri != null) {
+                                  Intent shareIntent = new Intent(Intent.ACTION_SEND);
+                                  shareIntent.setType(mimeType);
+                                  shareIntent.putExtra(Intent.EXTRA_STREAM, fileUri);
+                                  shareIntent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+                                  startActivity(Intent.createChooser(shareIntent, "ارسال یا باز کردن فایل"));
+                              }
+                          } catch (Exception e) {
+                              Toast.makeText(MainActivity.this, "خطا در ذخیره فایل: " + e.getMessage(), Toast.LENGTH_LONG).show();
+                          }
+                      });
+                  }
+
+                  @JavascriptInterface
+                  public void printPage() {
+                      runOnUiThread(() -> {
+                          PrintManager printManager = (PrintManager) getSystemService(Context.PRINT_SERVICE);
+                          if (printManager != null) {
+                              PrintDocumentAdapter printAdapter = webView.createPrintDocumentAdapter("Gozaresh_Carwash");
+                              printManager.print("گزارش ماهانه کارواش", printAdapter, new PrintAttributes.Builder().build());
+                          }
+                      });
+                  }
               }
 
               @Override
@@ -170,6 +329,6 @@ jobs:
       - name: Publish Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0
-          name: Hesab Carwash v1.0
+          tag_name: v1.1
+          name: Hesab Carwash v1.1
           files: Hesab-Carwash.apk
